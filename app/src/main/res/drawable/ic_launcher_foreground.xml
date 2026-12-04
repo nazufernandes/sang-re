@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle glowing ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F59E0B"
+        android:strokeAlpha="0.35"
+        android:strokeWidth="2.5"
+        android:pathData="M54,18 A36,36 0 1,1 53.99,18 Z" />
+    <!-- Back tilted card in Goan coral -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="10">
+        <path
+            android:fillColor="#E11D48"
+            android:pathData="M35,31 C35,27.69 37.69,25 41,25 L69,25 C72.31,25 75,27.69 75,31 L75,71 C75,74.31 72.31,77 69,77 L41,77 C37.69,77 35,74.31 35,71 Z" />
+    </group>
+    <!-- Front tilted card in crisp white -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="-7">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M33,33 C33,29.69 35.69,27 39,27 L67,27 C70.31,27 73,29.69 73,33 L73,73 C73,76.31 70.31,79 67,79 L39,79 C35.69,79 33,76.31 33,73 Z" />
+        <!-- Bold exclamation mark in sunset amber/navy -->
+        <path
+            android:fillColor="#0F172A"
+            android:pathData="M50,39 L56,39 L55,56 L51,56 Z M53,60 A3.3,3.3 0 1,1 52.99,60 Z" />
+    </group>
+</vector>

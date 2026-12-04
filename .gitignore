@@ -1,0 +1,11 @@
+# Android & Gradle build artifacts
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+*.log
+.idea/
+.vscode/
+hs_err_pid*.log
